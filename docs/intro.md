@@ -16,6 +16,10 @@ Aquí encontrarás guías paso a paso pensadas para equipos de negocio: cómo co
 
 - [Configuración de agentes IA](./guias/configuracion-agentes-ia) — cómo activar la IA, entrenarla con tu información y probarla antes de que responda a clientes.
 - [Crear una automatización para tomar pedidos](./automatizacion-tomar-pedido) — ejemplo paso a paso de una automatización que recibe un pedido y lo registra en el embudo.
+- [Catálogo y carrito](./catalogo-y-carrito) — cómo cargar artículos, precios y categorías, y cómo se arma un pedido con totales.
+- [Agenda por recursos](./agenda-por-recursos) — cómo cada calendario se convierte en un recurso con disponibilidad propia.
+- [Ejemplo completo de pedidos para un restaurante](./automatizacion-pedidos-restaurante) — automatización avanzada que usa muchos tipos de paso, con agenda, pagos, webhook y aprobaciones.
+- [Pedidos de comida rápida: catálogo, carrito y bucle](./automatizacion-comida-rapida) — menú con secciones, carrito nativo, cantidades, total y repetición hasta que el cliente paga.
 
 ## Cómo está organizada
 

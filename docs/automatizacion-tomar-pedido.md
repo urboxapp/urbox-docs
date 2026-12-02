@@ -357,3 +357,5 @@ Cuando el ejemplo básico funcione, puedes ampliarlo:
 - Enviar el pedido a tu sistema con **Enviar webhook**.
 - Asignar la conversación a un vendedor con **Asignar conversación**.
 - Crear una automatización de **seguimiento** que escriba al cliente si no responde en 24 horas.
+- Ver el [ejemplo completo de pedidos para un restaurante](./automatizacion-pedidos-restaurante), que usa todos los tipos de paso de una automatización.
+- Ver el [ejemplo de pedidos de comida rápida](./automatizacion-comida-rapida) si necesitas un menú con secciones, carrito nativo, cantidades, total y un bucle para agregar productos hasta pagar.
